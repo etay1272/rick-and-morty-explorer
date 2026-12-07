@@ -1,45 +1,45 @@
 # Rick & Morty Explorer
 
-אפליקציית Front-end לחיפוש דמויות ופרקים מתוך Rick and Morty. אפשר לפתוח עמוד פרטים לכל דמות, לשמור דמויות מועדפות ולחזור אליהן גם אחרי רענון הדפדפן.
+A front-end app for searching characters and episodes from Rick and Morty. Open a character's profile, save favorites, and return to them after refreshing the browser.
 
-## יכולות
+## Features
 
-- חיפוש דמויות לפי שם, סינון לפי סטטוס ודפדוף בתוצאות.
-- עמוד פרטי דמות עם נתונים על הדמות ורשימת הפרקים שבהם הופיעה.
-- שמירה והסרה של מועדפים מתוך כרטיס דמות או עמוד הפרטים; הנתונים נשמרים ב־`localStorage`.
-- חיפוש פרקים לפי שם ודפדוף בתוצאות.
-- מצבי טעינה, שגיאה ותוצאות ריקות, יחד עם פריסה רספונסיבית.
+- Search characters by name, filter by status, and browse paginated results.
+- View a character's profile and the episodes they appear in.
+- Add or remove favorites from a character card or profile. Favorites are saved in `localStorage`.
+- Search episodes by name and browse paginated results.
+- Loading, error, and empty states, with a responsive layout.
 
-## עמודים וכתובות
+## Pages and routes
 
-| כתובת | מה מוצג |
+| Route | Description |
 | --- | --- |
-| `/` | מעבר אוטומטי לרשימת הדמויות |
-| `/characters` | רשימת דמויות, חיפוש, סינון ודפדוף |
-| `/characters/:id` | פרטי דמות והופעות בפרקים |
-| `/favorites` | הדמויות שנשמרו כמועדפות |
-| `/episodes` | רשימת פרקים, חיפוש ודפדוף |
+| `/` | Redirects to the character directory |
+| `/characters` | Character list with search, filtering, and pagination |
+| `/characters/:id` | Character profile and episode appearances |
+| `/favorites` | Saved favorite characters |
+| `/episodes` | Episode list with search and pagination |
 
-## טכנולוגיות ומידע
+## Technology and data
 
-- React, TypeScript ו־Vite.
-- React Router לניהול העמודים והכתובות.
-- Vitest לבדיקות.
-- המידע מגיע מ־[Rick and Morty API](https://rickandmortyapi.com/api). ה־API ציבורי ואינו דורש מפתח.
-- הפרויקט רץ בדפדפן ואינו כולל שרת או מסד נתונים.
+- React, TypeScript, and Vite.
+- React Router for page and route navigation.
+- Vitest for testing.
+- Data comes from the [Rick and Morty API](https://rickandmortyapi.com/api), a public API that does not require an API key.
+- The app runs in the browser and does not include a server or database.
 
-## הרצה מקומית
+## Run locally
 
-נדרשים Node.js ו־npm.
+Node.js and npm are required.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Vite יציג בטרמינל את הכתובת המקומית של האפליקציה.
+Vite prints the local app address in the terminal.
 
-## בדיקות ובניית גרסה
+## Tests and production build
 
 ```bash
 npm test
@@ -48,10 +48,10 @@ npm run lint
 npm run build
 ```
 
-`npm test` מריץ את בדיקות Vitest פעם אחת בטרמינל. `npm run test:ui` פותח את ממשק Vitest האינטראקטיבי בדפדפן; הכתובת תופיע בטרמינל, ויש להשאיר את התהליך פועל בזמן העיון. `npm run lint` בודק את הקוד, ו־`npm run build` מריץ בדיקת TypeScript ויוצר build לייצור.
+`npm test` runs the Vitest tests once in the terminal. `npm run test:ui` opens the interactive Vitest UI in a browser; the address appears in the terminal, and the process must stay running while you use it. `npm run lint` checks the code, and `npm run build` type-checks the project and creates a production build.
 
-## תיעוד תהליך העבודה
+## Project documentation
 
-- [`PRD.md`](./PRD.md) — דרישות ותכולת הפרויקט.
-- [`tasks.md`](./tasks.md) — המשימות וקריטריוני הקבלה.
-- [`PROMPTS.md`](./PROMPTS.md) — פרומפטים מקצועיים והערות עבודה לפי שלבי הפיתוח.
+- [`PRD.md`](./PRD.md) — product requirements and project scope.
+- [`tasks.md`](./tasks.md) — project tasks and acceptance criteria.
+- [`PROMPTS.md`](./PROMPTS.md) — prompts and work notes for each development stage.
